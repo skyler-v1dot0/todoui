@@ -29,7 +29,8 @@ A small, fast todo TUI: keep several lists, add items, set priorities, check the
 
 ## Install
 
-Download a prebuilt binary, `.deb`, or `.rpm` for Linux or macOS from the
+Download a prebuilt binary (Linux or macOS) or a `.deb`, `.rpm`, or Arch
+`.pkg.tar.zst` package (Linux) from the
 [Releases page](https://github.com/skyler-v1dot0/todoui/releases).
 
 > **macOS:** the release binaries aren't signed, so macOS may block `todoui`

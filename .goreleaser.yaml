@@ -23,7 +23,9 @@ nfpms:
     homepage: https://github.com/skyler-v1dot0/todoui
     description: Simple todo TUI.
     maintainer: skyler-v1dot0 <https://github.com/skyler-v1dot0>
-    formats: [deb, rpm]
+    formats: [deb, rpm, archlinux]
+    archlinux:
+      packager: skyler-v1dot0 <https://github.com/skyler-v1dot0>
 
 changelog:
   sort: asc
